@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white text-ink-800 antialiased;
+    font-feature-settings: 'ss02', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-ink-800 text-white;
+  }
+}
+
+@layer components {
+  .container-narrow {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .gold-text {
+    background: linear-gradient(90deg, #b8901f 0%, #d4af37 50%, #9c7818 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .gold-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full
+           bg-gradient-to-b from-gold-500 to-gold-600 px-6 py-3
+           font-bold text-white shadow-gold transition
+           hover:from-gold-400 hover:to-gold-500 hover:-translate-y-0.5
+           active:translate-y-0 active:shadow-none;
+  }
+
+  .ink-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full
+           bg-ink-800 px-6 py-3 font-bold text-white transition
+           hover:bg-ink-900 hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  .ghost-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full
+           border border-ink-800/15 bg-white px-6 py-3
+           font-medium text-ink-800 transition
+           hover:bg-paper-50 hover:border-ink-800/30;
+  }
+
+  .section-padding {
+    @apply py-20 sm:py-28;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
