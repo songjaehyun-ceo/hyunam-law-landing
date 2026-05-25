@@ -31,7 +31,7 @@ export default function Footer() {
             </h4>
             <ul className="mt-4 space-y-2 text-sm text-ink-800/70">
               <li>법무법인 현암 (예시)</li>
-              <li>대표 변호사 : 홍길동</li>
+              <li>대표 변호사 : 김서연</li>
               <li>사업자등록번호 : 000-00-00000</li>
               <li>주소 : 서울특별시 ○○구 ○○로 00, 0층</li>
               <li>대표번호 : 1577-0000</li>

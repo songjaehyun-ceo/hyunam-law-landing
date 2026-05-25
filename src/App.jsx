@@ -1,9 +1,13 @@
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
+import Stats from './components/Stats.jsx';
 import Categories from './components/Categories.jsx';
 import WhyUs from './components/WhyUs.jsx';
+import Lawyer from './components/Lawyer.jsx';
 import Comparison from './components/Comparison.jsx';
+import Scenarios from './components/Scenarios.jsx';
 import Process from './components/Process.jsx';
+import FAQ from './components/FAQ.jsx';
 import BottomCTA from './components/BottomCTA.jsx';
 import Footer from './components/Footer.jsx';
 
@@ -17,10 +21,14 @@ export default function App() {
       <Header />
       <main className="pt-20 pb-32 sm:pb-28">
         <Hero />
+        <Stats />
         <Categories />
         <WhyUs />
+        <Lawyer />
         <Comparison />
+        <Scenarios />
         <Process />
+        <FAQ />
       </main>
       <Footer />
       <BottomCTA />
